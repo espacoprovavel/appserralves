@@ -19,7 +19,7 @@
 <meta name="twitter:description" content="Sistema de orçamentos Legado Decor" />
 <meta name="twitter:image" content="https://legado-decor.web.app/app-orcamentos/icons/icon-512.png" />
 <link rel="manifest" href="manifest.json" />
-<meta name="theme-color" content="#7A6652" />
+<meta name="theme-color" content="#1A1A1A" />
 <meta name="apple-mobile-web-app-capable" content="yes" />
 <meta name="apple-mobile-web-app-status-bar-style" content="black" />
 <meta name="apple-mobile-web-app-title" content="Legado Decor" />
@@ -35,16 +35,16 @@
 <script type="module" src="cloud.js"></script>
 <style>
   :root {
-    --dark: #7A6652;
-    --gold: #B8A080;
-    --creme: #F7F3EE;
+    --dark: #1A1A1A;
+    --gold: #555555;
+    --creme: #FFFFFF;
     --white: #FFFFFF;
-    --muted: #9E8E7E;
-    --border: #D9CFC4;
-    --soft: #F3EDE6;
-    --wa: #7A6652;
-    --err: #A83232;
-    --ok: #7A6652;
+    --muted: #777777;
+    --border: #D0D0D0;
+    --soft: #F5F5F5;
+    --wa: #1A1A1A;
+    --err: #CC0000;
+    --ok: #1A1A1A;
   }
   * { box-sizing: border-box; }
   html, body { margin: 0; padding: 0; max-width: 100%; overflow-x: hidden; }
@@ -688,7 +688,7 @@
     <div class="brand">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 176 100" role="img" aria-label="Legado Decor">
         <g transform="translate(88,32)">
-          <g fill="#B8A080">
+          <g fill="#555555">
             <ellipse cx="0" cy="-20" rx="1.4" ry="12" transform="rotate(0)"/>
             <ellipse cx="0" cy="-20" rx="1.4" ry="12" transform="rotate(51.43)"/>
             <ellipse cx="0" cy="-20" rx="1.4" ry="12" transform="rotate(102.86)"/>
@@ -697,7 +697,7 @@
             <ellipse cx="0" cy="-20" rx="1.4" ry="12" transform="rotate(257.14)"/>
             <ellipse cx="0" cy="-20" rx="1.4" ry="12" transform="rotate(308.57)"/>
           </g>
-          <circle cx="0" cy="0" r="5.5" fill="#B8A080"/>
+          <circle cx="0" cy="0" r="5.5" fill="#555555"/>
         </g>
         <text x="88" y="70" font-family="'Playfair Display', Georgia, serif" font-size="14" font-weight="700" letter-spacing="2.5" fill="#F5F0E6" text-anchor="middle">LEGADO DECOR</text>
         <text x="88" y="84" font-family="'DM Sans', Arial, sans-serif" font-size="5.5" letter-spacing="2" fill="rgba(245,240,230,0.55)" text-anchor="middle">ELEGÂNCIA FEITA À SUA MEDIDA</text>
@@ -1153,22 +1153,22 @@
             <div class="field">
               <label>Cor principal</label>
               <div style="display:flex;gap:8px;align-items:center;">
-                <input type="color" id="brandColorPrimary" value="#7A6652" style="width:48px;height:40px;padding:2px;border:1px solid var(--border);cursor:pointer;" />
-                <input type="text" id="brandColorPrimaryHex" value="#7A6652" style="max-width:100px;font-family:monospace;font-size:13px;" maxlength="7" />
+                <input type="color" id="brandColorPrimary" value="#1A1A1A" style="width:48px;height:40px;padding:2px;border:1px solid var(--border);cursor:pointer;" />
+                <input type="text" id="brandColorPrimaryHex" value="#1A1A1A" style="max-width:100px;font-family:monospace;font-size:13px;" maxlength="7" />
               </div>
             </div>
             <div class="field">
               <label>Cor de destaque</label>
               <div style="display:flex;gap:8px;align-items:center;">
-                <input type="color" id="brandColorAccent" value="#B8A080" style="width:48px;height:40px;padding:2px;border:1px solid var(--border);cursor:pointer;" />
-                <input type="text" id="brandColorAccentHex" value="#B8A080" style="max-width:100px;font-family:monospace;font-size:13px;" maxlength="7" />
+                <input type="color" id="brandColorAccent" value="#555555" style="width:48px;height:40px;padding:2px;border:1px solid var(--border);cursor:pointer;" />
+                <input type="text" id="brandColorAccentHex" value="#555555" style="max-width:100px;font-family:monospace;font-size:13px;" maxlength="7" />
               </div>
             </div>
           </div>
           <div id="brandColorPreview" style="display:flex;gap:0;height:40px;margin-top:8px;overflow:hidden;border:1px solid var(--border);">
-            <div style="flex:3;background:#7A6652;"></div>
-            <div style="flex:2;background:#B8A080;"></div>
-            <div style="flex:2;background:#F7F3EE;"></div>
+            <div style="flex:3;background:#1A1A1A;"></div>
+            <div style="flex:2;background:#555555;"></div>
+            <div style="flex:2;background:#FFFFFF;"></div>
           </div>
           <p class="muted small" style="margin-top:6px;">A cor principal é usada no cabeçalho, botões e textos. A cor de destaque nos acentos e destaques.</p>
 
@@ -4267,8 +4267,8 @@ $('#btnResetConfig').addEventListener('click', () => {
 // ============================================================
 const K_BRAND = 'ld_branding';
 const DEFAULT_BRAND = {
-  colorPrimary: '#7A6652',
-  colorAccent: '#B8A080',
+  colorPrimary: '#1A1A1A',
+  colorAccent: '#555555',
   name: 'LEGADO DECOR',
   tagline: 'ELEGÂNCIA FEITA À SUA MEDIDA',
   logo: ''
