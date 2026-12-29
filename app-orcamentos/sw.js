@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'sd-orcamentos-v53';
+const CACHE_VERSION = 'sd-orcamentos-v54';
 const ASSETS = [
   './',
   './index.html',
